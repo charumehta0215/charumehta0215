@@ -20,7 +20,7 @@ Interested in system design, database optimization, event-driven architecture, a
 
 **Cloud & Infrastructure:** AWS · Docker · Linux · Nginx · GitLab CI/CD
 
-**Architecture & Security:** Distributed Systems · API Gateways · Event-Driven Architecture · JWT · JWKS · Casbin RBAC
+**Architecture & Security:** · API Gateways · Event-Driven Architecture · JWT · JWKS · Casbin RBAC
 
 **AI Integrations:** AWS Bedrock · Gemini AI
 
